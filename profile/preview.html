@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Profile cards preview</title>
+<style>
+  body { margin: 0; font-family: ui-monospace, monospace; background: #888; }
+  .row { display: flex; gap: 24px; padding: 24px; align-items: flex-start; justify-content: center; }
+  .col { width: 880px; padding: 20px; border-radius: 12px; }
+  .light { background: #ffffff; }
+  .dark { background: #0d1117; }
+  h2 { font-size: 13px; letter-spacing: 2px; margin: 0 0 14px; }
+  .light h2 { color: #555; } .dark h2 { color: #aaa; }
+  img { display: block; }
+  .full { width: 100%; margin-bottom: 12px; }
+  .half { width: 49%; }
+  .quarter { width: 23%; }
+  .pair { display: flex; justify-content: space-between; margin-bottom: 12px; }
+  .links { display: flex; justify-content: space-between; margin-bottom: 12px; }
+  a { display: contents; }
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="col light" id="light"><h2>LIGHT</h2></div>
+  <div class="col dark" id="dark"><h2>DARK</h2></div>
+</div>
+<script>
+const CARDS = [
+  { n: "header", cls: "full" },
+  { n: "about", cls: "full" },
+  { n: "stack", cls: "full" },
+  { pair: ["stats", "languages"] },
+  { n: "streak", cls: "full" },
+  { n: "projects", cls: "full" },
+  { pair: ["project-1", "project-2"] },
+  { pair: ["project-3", "project-4"] },
+  { links: ["link-instagram", "link-github", "link-linkedin", "link-email"] },
+  { n: "footer", cls: "full" },
+];
+for (const theme of ["light", "dark"]) {
+  const col = document.getElementById(theme);
+  for (const c of CARDS) {
+    if (c.n) {
+      const img = new Image();
+      img.src = `cards/${c.n}-${theme}.svg`;
+      img.className = c.cls;
+      img.alt = c.n;
+      col.appendChild(img);
+    } else {
+      const div = document.createElement("div");
+      div.className = c.pair ? "pair" : "links";
+      for (const n of (c.pair || c.links)) {
+        const img = new Image();
+        img.src = `cards/${n}-${theme}.svg`;
+        img.className = c.pair ? "half" : "quarter";
+        img.alt = n;
+        div.appendChild(img);
+      }
+      col.appendChild(div);
+    }
+  }
+}
+</script>
+</body>
+</html>

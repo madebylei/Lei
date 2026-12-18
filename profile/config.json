@@ -1,0 +1,67 @@
+{
+  "username": "madebylei",
+  "name": "LEI",
+  "role": "Full stack developer",
+  "location": "madebylei.com",
+  "photo": "profile/assets/photo.jpg",
+  "about": [
+    { "date": "today", "message": "building this animated profile readme" },
+    { "date": "this week", "message": "learning svg animation and shaders" },
+    { "date": "last month", "message": "shipped madebylei.com" },
+    { "date": "2024", "message": "init: first commit" }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "Three.js",
+    "GSAP",
+    "Tailwind CSS",
+    "Vite",
+    "Figma",
+    "PostgreSQL",
+    "Docker",
+    "Vercel",
+    "Git",
+    "HTML5",
+    "CSS3"
+  ],
+  "projects": [
+    {
+      "name": "Lei",
+      "url": "https://github.com/madebylei/Lei",
+      "description": "My GitHub profile README, rendered as animated SVG cards.",
+      "language": "JavaScript",
+      "tags": ["svg", "animation", "readme"]
+    },
+    {
+      "name": "project-two",
+      "url": "https://github.com/madebylei/project-two",
+      "description": "Edit me in profile/config.json — one sentence about this project.",
+      "language": "TypeScript",
+      "tags": ["web", "wip"]
+    },
+    {
+      "name": "project-three",
+      "url": "https://github.com/madebylei/project-three",
+      "description": "Edit me in profile/config.json — one sentence about this project.",
+      "language": "JavaScript",
+      "tags": ["tool"]
+    },
+    {
+      "name": "project-four",
+      "url": "https://github.com/madebylei/project-four",
+      "description": "Edit me in profile/config.json — one sentence about this project.",
+      "language": "CSS",
+      "tags": ["design"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://instagram.com/madebylei" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/madebylei" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/madebylei" },
+    { "label": "Email", "icon": "mail", "url": "mailto:info@madebylei.com" }
+  ]
+}
